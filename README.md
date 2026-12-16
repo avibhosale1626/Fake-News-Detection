@@ -5,6 +5,10 @@ This project uses Machine Learning and Natural Language Processing (NLP) to iden
 
 The model analyzes news article text, extracts important features using TF-IDF Vectorization, and predicts the category using Logistic Regression.
 
+📥 Dataset Download Links
+
+Kaggle:(https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset)
+
 🎯 Project Objectives
 - Detect fake and real news articles.
 - Perform text preprocessing and cleaning.
